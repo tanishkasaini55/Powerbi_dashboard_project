@@ -46,6 +46,10 @@ Monthly & Weekly Sales Trends
 
 Customer Ratings Analysis
 
+📸 Dashboard Preview
+
+![a42983eb-cca2-4f14-97aa-bedb8f13bf95](https://github.com/user-attachments/assets/d2d2c570-480b-4d81-bd7a-6dee349fa812)
+
 📂 Project Files
 
 📊 Download Dashboard (PBIX)-- ./Motorola%20sales%20dashboard.pbix
