@@ -1,80 +1,72 @@
 📊 Mobile Sales Dashboard – Power BI
-This is a Power BI dashboard project where I analyzed mobile sales data to uncover trends and patterns in sales, payments, and customer behavior.
-The idea behind this project was to practice my data visualization skills and present insights in a way that feels useful for business decision-making.
+
+
+📊 A Power BI project analyzing Motorola mobile sales, customer ratings, and payment methods – built to practice dashboard design and data storytelling.
 
 🔍 Project Overview
-I worked with a sales dataset (sample data) and built an interactive dashboard in Power BI.
-Some of the key things I wanted to explore were:
 
-How sales vary across cities and months?
+This project explores mobile sales data and provides interactive insights on:
 
-Which brands and models perform the best?
+Sales performance by city, model, and brand
 
-Which payment methods customers prefer?
+Customer preferences through ratings & payment methods
 
-What customers think based on their ratings?
+Monthly & weekly sales trends
 
+The dashboard helps to identify patterns that can guide business decisions.
 
-📈 Key Insights from Dashboard
+📈 Key Insights 
 
-🌍 Delhi turned out to be the top-performing city in terms of sales.
+🌍 Delhi was the top city by sales.
 
-📱 iPhone SE and Samsung models were among the highest-selling devices.
+📱 iPhone SE & Samsung models were among the highest sellers.
 
-💳 UPI & Credit Cards together covered most of the transactions.
+💳 UPI & Credit Cards were the most popular payment methods.
 
-⭐ Customers gave Samsung the highest ratings compared to other brands.
+⭐ Customers gave the highest ratings to Samsung.
 
-📅 Sales were strongest on Mondays, showing a weekday pattern.
+📅 Sales peaked on Mondays.
 
+🛠 Tools & Technologies
 
-🛠 Tools & Technologies Used
+Power BI – Dashboard design & data visualization
 
-Power BI – for data modeling and dashboard building
+Excel – Dataset preparation
 
-Excel – as the dataset source
+DAX – Measures and KPIs
+Dashboard Highlights
 
-DAX – to create measures and KPIs
+Sales by City (Map visualization)
 
+Total Sales by Mobile Model & Brand
 
-📊 Dashboard Highlights
+Transactions by Payment Method (Pie chart)
 
-Sales by City (map visualization)
+Monthly & Weekly Sales Trends
 
-Sales by Mobile Model & Brand
+Customer Ratings Analysis
 
-Transactions by Payment Method (pie chart)
+📂 Project Files
 
-Sales Trend (monthly & weekday)
+📊 Download Dashboard (PBIX)-- ./Motorola%20sales%20dashboard.pbix
 
-Customer Ratings breakdown
+📑 Download Dataset (Excel)-- ./Mobile%20Sales%20Data.xlsx
 
+🖼️ Dashboard Screenshot-- ./Motorola.png
 
-📂 Repository Structure
-
-📂 Mobile-Sales-Dashboard
- ┣ 📊 Mobile_Sales_Dashboard.pbix
- ┣ 📸 Dashboard_Screenshot.png
- ┣ 📑 README.md
- ┗ 📂 Dataset (if public)
-
-
----
-
-📸 Dashboard Preview
-
-Here’s a quick look at the dashboard:
 
 🎯 What I Learned
 
-Through this project, I practiced how to:
+Through this project, I improved my skills in:
 
-Build interactive visuals in Power BI
+Building interactive Power BI dashboards
 
-Use DAX for calculated measures
+Writing DAX measures for KPIs
 
-Design dashboards that give clear business insights
+Presenting business insights from raw sales data
+
+✨ If you like this project, feel free to ⭐ the repo!
 
 
-This project was a great way to combine technical skills with analytical thinking.
-✨ If you found this project interesting, feel free to ⭐ the repo!
+ 
+ 
