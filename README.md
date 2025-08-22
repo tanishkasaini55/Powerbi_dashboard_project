@@ -52,11 +52,9 @@ Customer Ratings Analysis
 
 📂 Project Files
 
-📊 Download Dashboard (PBIX) ./Motorola%20sales%20dashboard.pbix
-
-📑 Download Dataset (Excel) ./Mobile%20Sales%20Data.xlsx
-
-🖼️ Dashboard Screenshot ./Motorola.png
+ 📊 **Dataset**: [Mobile Sales Data.xlsx](Mobile%20Sales%20Data.xlsx)  
+- 📑 **Dashboard File (PBIX)**: [Motorola sales dashboard.pbix](Motorola%20sales%20dashboard.pbix)  
+- 🖼️ **Dashboard Preview (PNG)**: [Motorola.png](Motorola.png)  
 
 
 🎯 What I Learned
