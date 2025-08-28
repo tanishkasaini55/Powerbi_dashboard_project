@@ -1,8 +1,5 @@
 📊 Mobile Sales Dashboard – Power BI
 
-
-📊 A Power BI project analyzing Motorola mobile sales, customer ratings, and payment methods – built to practice dashboard design and data storytelling.
-
 🔍 Project Overview
 
 This project explores mobile sales data and provides interactive insights on:
